@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SeatWidget</class>
+ <widget class="QWidget" name="SeatWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>572</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1000</width>
+    <height>572</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1000</width>
+    <height>572</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Seat</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1000</width>
+     <height>572</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>1000</width>
+     <height>572</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>1000</width>
+     <height>572</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>28</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/:/seat.png);</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_back">
+   <property name="geometry">
+    <rect>
+     <x>-27</x>
+     <y>0</y>
+     <width>138</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.2);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.2);
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="comboBox">
+   <property name="geometry">
+    <rect>
+     <x>455</x>
+     <y>26</y>
+     <width>261</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QComboBox{
+background-color: rgb(193, 165, 206);
+color: rgb(255, 255, 255);
+border:none;
+}
+QComboBox::drop-down{
+border:none;
+}
+QComboBox QAbstractItemView{
+border:none;
+background-color:rgb(193, 165, 206);
+color: rgb(255, 255, 255);
+outline:none;
+}
+QComboBox QAbstractItemView::item:selected {
+background-color:rgb(193, 165, 206);
+color: white;
+}</string>
+   </property>
+   <item>
+    <property name="text">
+     <string/>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>小邓</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>小张</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>815</x>
+     <y>20</y>
+     <width>211</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>24</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 255, 255);</string>
+   </property>
+   <property name="text">
+    <string>座位预选</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_sw_a">
+   <property name="geometry">
+    <rect>
+     <x>440</x>
+     <y>200</y>
+     <width>51</width>
+     <height>102</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+color:white;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.5);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.5);;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_jj_a">
+   <property name="geometry">
+    <rect>
+     <x>354</x>
+     <y>350</y>
+     <width>51</width>
+     <height>102</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+color:white;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.5);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.5);;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_jj_b">
+   <property name="geometry">
+    <rect>
+     <x>438</x>
+     <y>351</y>
+     <width>51</width>
+     <height>102</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+color:white;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.5);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.5);;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_sw_b">
+   <property name="geometry">
+    <rect>
+     <x>609</x>
+     <y>200</y>
+     <width>51</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+color:white;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.5);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.5);;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_jj_c">
+   <property name="geometry">
+    <rect>
+     <x>609</x>
+     <y>352</y>
+     <width>51</width>
+     <height>102</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+color:white;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.5);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.5);;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_jj_d">
+   <property name="geometry">
+    <rect>
+     <x>701</x>
+     <y>351</y>
+     <width>51</width>
+     <height>102</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+color:white;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.5);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.5);;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_jj_e">
+   <property name="geometry">
+    <rect>
+     <x>786</x>
+     <y>350</y>
+     <width>51</width>
+     <height>102</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+color:white;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.5);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.5);;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QSpinBox" name="spinBox_3">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>230</y>
+     <width>91</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Microsoft YaHei</family>
+     <pointsize>20</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QSpinBox::up-button {
+	color: rgb(193, 165, 206);
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 15px;
+    border: 2px solid #c1a5ce;
+    border-top-right-radius: 3px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 15px;
+    border: 2px solid #c1a5ce;
+    border-bottom-right-radius: 3px;
+}
+
+QSpinBox::up-button:hover, QSpinBox::down-button:hover {
+    background: #aba4bc;
+}
+
+QSpinBox::up-button:pressed, QSpinBox::down-button:pressed {
+    background: #rgb(165, 124, 184);
+}
+
+QSpinBox {
+    background : transparent;
+    color : rgb(200, 163, 190)
+}</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>25</y>
+     <width>51</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>18</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 255, 255);</string>
+   </property>
+   <property name="text">
+    <string>选择
+订单</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>46</x>
+     <y>218</y>
+     <width>131</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 255, 255);</string>
+   </property>
+   <property name="text">
+    <string>商务舱</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QSpinBox" name="spinBox_4">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>380</y>
+     <width>91</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Microsoft YaHei</family>
+     <pointsize>20</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QSpinBox::up-button {
+	color: rgb(193, 165, 206);
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 15px;
+    border: 2px solid #c1a5ce;
+    border-top-right-radius: 3px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 15px;
+    border: 2px solid #c1a5ce;
+    border-bottom-right-radius: 3px;
+}
+
+QSpinBox::up-button:hover, QSpinBox::down-button:hover {
+    background: #aba4bc;
+}
+
+QSpinBox::up-button:pressed, QSpinBox::down-button:pressed {
+    background: #rgb(165, 124, 184);
+}
+
+QSpinBox {
+    background : transparent;
+    color : rgb(200, 163, 190)
+}</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_loginregister">
+   <property name="geometry">
+    <rect>
+     <x>830</x>
+     <y>500</y>
+     <width>111</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>24</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton#Btn_loginregister {
+    background: transparent; /* 整体+内部背景透明 */
+    border: none; /* 去边框 */
+    background-image: none; /* 清默认内部填充图 */
+    padding: 0; /* 去内部边距（避免空白残留） */
+	color:rgb(225, 194, 215);
+}
+/* 覆盖所有交互状态的内部填充色 */
+QPushButton#Btn_loginregister:hover{
+	color: #a57cb8;
+}
+QPushButton#Btn_loginregister:pressed,
+QPushButton#Btn_loginregister:focus {
+    background: rgba(0, 0, 0, 0); /* 交互时内部仍透明 */
+    outline: none; /* 清聚焦虚线 */
+}</string>
+   </property>
+   <property name="text">
+    <string>确 定</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_5">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>370</y>
+     <width>131</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 255, 255);</string>
+   </property>
+   <property name="text">
+    <string>经济舱</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/:">
+        <file>cover.png</file>
+        <file>login.png</file>
+        <file>register.png</file>
+        <file>information.png</file>
+        <file>manage.png</file>
+        <file>reimbursement.png</file>
+        <file>home.png</file>
+        <file>book.png</file>
+        <file>location.png</file>
+        <file>number.png</file>
+        <file>time.png</file>
+        <file>text.png</file>
+        <file>arrow.png</file>
+        <file>show.png</file>
+        <file>pay.png</file>
+        <file>seat.png</file>
+        <file>plane.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,1294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>StfmodiWidget</class>
+ <widget class="QWidget" name="StfmodiWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>572</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1000</width>
+    <height>572</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1000</width>
+    <height>572</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Stfmodi</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1000</width>
+     <height>572</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>1000</width>
+     <height>572</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>1000</width>
+     <height>572</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/:/staff_modi.png);</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_back">
+   <property name="geometry">
+    <rect>
+     <x>-40</x>
+     <y>0</y>
+     <width>151</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 45px;
+background-color:transparent;
+border:none;
+}
+QPushButton:hover{
+background-color: rgba(240,242,245,0.2);
+}
+QPushButton:checked{
+background-color: rgba(240,242,245,0.2);
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>810</x>
+     <y>0</y>
+     <width>191</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 255, 255);</string>
+   </property>
+   <property name="text">
+    <string>航班信息修改</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>43</x>
+     <y>99</y>
+     <width>727</width>
+     <height>456</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="currentIndex">
+    <number>2</number>
+   </property>
+   <widget class="QWidget" name="page">
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;</string>
+    </property>
+    <widget class="QPushButton" name="Btn_addFlight">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>413</y>
+       <width>121</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Microsoft YaHei UI</family>
+       <pointsize>18</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="mouseTracking">
+      <bool>true</bool>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::FocusPolicy::ClickFocus</enum>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton{
+background: transparent; 
+border: none; 
+background-image: none; 
+padding: 0; /* 去内部边距（避免空白残留） */
+color: rgb(193, 165, 206);
+}
+
+QPushButton:hover{
+color: rgb(208, 208, 236);
+}
+QPushButton:pressed,
+QPushButton:focus {
+background: rgba(0, 0, 0, 0); 
+outline: none; /* 清聚焦虚线 */
+}</string>
+     </property>
+     <property name="text">
+      <string>点击增加</string>
+     </property>
+     <property name="autoDefault">
+      <bool>false</bool>
+     </property>
+     <property name="default">
+      <bool>false</bool>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QTableWidget" name="Flighttable">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>731</width>
+       <height>409</height>
+      </rect>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="cursor" stdset="0">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::FocusPolicy::ClickFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QHeaderView::section{
+font: 700 14pt &quot;Microsoft YaHei UI&quot;;
+background-color:transparent;
+border:none;
+padding:5px;
+color: rgb(191, 191, 217);
+text-align:center;
+}
+QTableWidget{
+font: 700 12pt &quot;Microsoft YaHei UI&quot;;
+background-color:transparent;
+border:none;
+color: rgb(191, 191, 217);
+gridline-color: transparent;
+outline: 0;
+}
+
+QTableWidget::item{
+background-color:transparent;
+color: rgb(191, 191, 217);
+border-color: transparent;
+}
+
+QTableWidget::item:selected{
+background-color: transparent;
+border: 1px solid rgb(242, 242, 242);
+}
+
+QTableWidget QLineEdit{
+font: 700 12pt &quot;Microsoft YaHei UI&quot;;
+background-color:white;
+color: rgb(191, 191, 217);
+border: 1px solid rgb(242, 242, 242);
+}
+QScrollBar{
+background-color:transparent;
+width:10px;
+height:10px;
+}
+QScrollBar::handle{
+background-color:rgba(186,151,206,0.5);
+border-radius:5px;
+min-width:50px;
+min-height:50px;
+}
+QScrollBar::handle::hover{
+background-color:rgba(186,151,206,0.8);
+}
+QScrollBar::add-line,QScrollBar::sub-line{
+background-color:transparent;
+border:none;
+}</string>
+     </property>
+     <property name="showGrid">
+      <bool>false</bool>
+     </property>
+     <property name="gridStyle">
+      <enum>Qt::PenStyle::SolidLine</enum>
+     </property>
+     <column>
+      <property name="text">
+       <string>航班号</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转到达时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转出发时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>到达时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>目的地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>到达机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>商务舱票价</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>经济舱票价</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>飞机类型</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>航空公司</string>
+      </property>
+     </column>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_2">
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;</string>
+    </property>
+    <widget class="QTableWidget" name="Flighttable_2">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>727</width>
+       <height>456</height>
+      </rect>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="cursor" stdset="0">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::FocusPolicy::ClickFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QHeaderView::section{
+font: 700 14pt &quot;Microsoft YaHei UI&quot;;
+background-color:transparent;
+border:none;
+padding:5px;
+color: rgb(191, 191, 217);
+text-align:center;
+}
+QTableWidget{
+font: 700 12pt &quot;Microsoft YaHei UI&quot;;
+background-color:transparent;
+border:none;
+color: rgb(191, 191, 217);
+gridline-color: transparent;
+outline: 0;
+}
+
+QTableWidget::item{
+background-color:transparent;
+color: rgb(191, 191, 217);
+border-color: transparent;
+}
+
+QTableWidget::item:selected{
+background-color: transparent;
+border: 1px solid rgb(242, 242, 242);
+}
+
+QTableWidget QLineEdit{
+font: 700 12pt &quot;Microsoft YaHei UI&quot;;
+background-color:white;
+color: rgb(191, 191, 217);
+border: 1px solid rgb(242, 242, 242);
+}
+QScrollBar{
+background-color:transparent;
+width:10px;
+height:10px;
+}
+QScrollBar::handle{
+background-color:rgba(186,151,206,0.5);
+border-radius:5px;
+min-width:50px;
+min-height:50px;
+}
+QScrollBar::handle::hover{
+background-color:rgba(186,151,206,0.8);
+}
+QScrollBar::add-line,QScrollBar::sub-line{
+background-color:transparent;
+border:none;
+}</string>
+     </property>
+     <column>
+      <property name="text">
+       <string>航班号</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转出发时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>到达时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>目的地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>到达机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>商务舱票价</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>经济舱票价</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>飞机类型</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>航空公司</string>
+      </property>
+     </column>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_3">
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;</string>
+    </property>
+    <widget class="QTableWidget" name="Flighttable_3">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>727</width>
+       <height>456</height>
+      </rect>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="cursor" stdset="0">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::FocusPolicy::ClickFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QHeaderView::section{
+font: 700 14pt &quot;Microsoft YaHei UI&quot;;
+background-color:transparent;
+border:none;
+padding:5px;
+color: rgb(191, 191, 217);
+text-align:center;
+}
+QTableWidget{
+font: 700 12pt &quot;Microsoft YaHei UI&quot;;
+background-color:transparent;
+border:none;
+color: rgb(191, 191, 217);
+gridline-color: transparent;
+outline: 0;
+}
+
+QTableWidget::item{
+background-color:transparent;
+color: rgb(191, 191, 217);
+border-color: transparent;
+}
+
+QTableWidget::item:selected{
+background-color: transparent;
+border: 1px solid rgb(242, 242, 242);
+}
+
+QTableWidget QLineEdit{
+font: 700 12pt &quot;Microsoft YaHei UI&quot;;
+background-color:white;
+color: rgb(191, 191, 217);
+border: 1px solid rgb(242, 242, 242);
+}
+QScrollBar{
+background-color:transparent;
+width:10px;
+height:10px;
+}
+QScrollBar::handle{
+background-color:rgba(186,151,206,0.5);
+border-radius:5px;
+min-width:50px;
+min-height:50px;
+}
+QScrollBar::handle::hover{
+background-color:rgba(186,151,206,0.8);
+}
+QScrollBar::add-line,QScrollBar::sub-line{
+background-color:transparent;
+border:none;
+}</string>
+     </property>
+     <column>
+      <property name="text">
+       <string>航班号</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转出发时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>到达时间</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>目的地</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>出发机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>中转机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>到达机场</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>商务舱票价</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>经济舱票价</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>飞机类型</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>航空公司</string>
+      </property>
+     </column>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="Btn_add">
+   <property name="geometry">
+    <rect>
+     <x>805</x>
+     <y>86</y>
+     <width>194</width>
+     <height>74</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::ClickFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 15px;
+background-color: rgb(216, 197, 225);
+border:none;
+color: rgb(255, 255, 255);
+}
+QPushButton:hover{
+background-color: transparent;
+}
+QPushButton:checked{
+background-color: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>航班增加</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+   <property name="autoDefault">
+    <bool>false</bool>
+   </property>
+   <property name="default">
+    <bool>false</bool>
+   </property>
+   <property name="flat">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_delete">
+   <property name="geometry">
+    <rect>
+     <x>805</x>
+     <y>175</y>
+     <width>194</width>
+     <height>74</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::ClickFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 15px;
+background-color: rgb(216, 197, 225);
+border:none;
+color: rgb(255, 255, 255);
+}
+QPushButton:hover{
+background-color: transparent;
+}
+QPushButton:checked{
+background-color: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>航班删除</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+   <property name="autoDefault">
+    <bool>false</bool>
+   </property>
+   <property name="default">
+    <bool>false</bool>
+   </property>
+   <property name="flat">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_delay">
+   <property name="geometry">
+    <rect>
+     <x>805</x>
+     <y>264</y>
+     <width>194</width>
+     <height>73</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::ClickFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+border-radius: 15px;
+background-color: rgb(216, 197, 225);
+border:none;
+color: rgb(255, 255, 255);
+}
+QPushButton:hover{
+background-color: transparent;
+}
+QPushButton:checked{
+background-color: transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string>航班修改</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+   <property name="autoDefault">
+    <bool>false</bool>
+   </property>
+   <property name="default">
+    <bool>false</bool>
+   </property>
+   <property name="flat">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_add_2">
+   <property name="geometry">
+    <rect>
+     <x>820</x>
+     <y>510</y>
+     <width>171</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: transparent; 
+border: none; 
+background-image: none; 
+padding: 0; /* 去内部边距（避免空白残留） */
+color: rgb(193, 165, 206);
+}
+
+QPushButton:hover{
+color: rgb(208, 208, 236);
+}
+QPushButton:pressed,
+QPushButton:focus {
+background: rgba(0, 0, 0, 0); 
+outline: none; /* 清聚焦虚线 */
+}</string>
+   </property>
+   <property name="text">
+    <string>确认增加</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_delete_2">
+   <property name="geometry">
+    <rect>
+     <x>820</x>
+     <y>510</y>
+     <width>171</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: transparent; 
+border: none; 
+background-image: none; 
+padding: 0; /* 去内部边距（避免空白残留） */
+color: rgb(193, 165, 206);
+}
+
+QPushButton:hover{
+color: rgb(208, 208, 236);
+}
+QPushButton:pressed,
+QPushButton:focus {
+background: rgba(0, 0, 0, 0); 
+outline: none; /* 清聚焦虚线 */
+}</string>
+   </property>
+   <property name="text">
+    <string>确认删除</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_delay_2">
+   <property name="geometry">
+    <rect>
+     <x>820</x>
+     <y>510</y>
+     <width>171</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>22</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: transparent; 
+border: none; 
+background-image: none; 
+padding: 0; /* 去内部边距（避免空白残留） */
+color: rgb(193, 165, 206);
+}
+
+QPushButton:hover{
+color: rgb(208, 208, 236);
+}
+QPushButton:pressed,
+QPushButton:focus {
+background: rgba(0, 0, 0, 0); 
+outline: none; /* 清聚焦虚线 */
+}</string>
+   </property>
+   <property name="text">
+    <string>确认修改</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="Btn_search_1">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>10</y>
+     <width>240</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>18</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>IBeamCursor</cursorShape>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::ClickFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit{
+background-image: url(:/:/text2.png);
+border:none;
+color:white;
+placeholder-text-color:white;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+   <property name="dragEnabled">
+    <bool>true</bool>
+   </property>
+   <property name="readOnly">
+    <bool>false</bool>
+   </property>
+   <property name="placeholderText">
+    <string>航班号</string>
+   </property>
+   <property name="cursorMoveStyle">
+    <enum>Qt::CursorMoveStyle::LogicalMoveStyle</enum>
+   </property>
+   <property name="clearButtonEnabled">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="Btn_search_2">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>56</y>
+     <width>240</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>18</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>IBeamCursor</cursorShape>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::ClickFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit{
+background-image: url(:/:/text2.png);
+border:none;
+color:white;
+placeholder-text-color:white;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+   <property name="dragEnabled">
+    <bool>true</bool>
+   </property>
+   <property name="readOnly">
+    <bool>false</bool>
+   </property>
+   <property name="placeholderText">
+    <string>出发地</string>
+   </property>
+   <property name="cursorMoveStyle">
+    <enum>Qt::CursorMoveStyle::LogicalMoveStyle</enum>
+   </property>
+   <property name="clearButtonEnabled">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Btn_search_5">
+   <property name="geometry">
+    <rect>
+     <x>670</x>
+     <y>30</y>
+     <width>121</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Microsoft YaHei UI</family>
+     <pointsize>20</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::ClickFocus</enum>
+   </property>
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+background: transparent; 
+border: none; 
+background-image: none; 
+padding: 0; /* 去内部边距（避免空白残留） */
+color: rgb(193, 165, 206);
+}
+
+QPushButton:hover{
+color: rgb(208, 208, 236);
+}
+QPushButton:pressed,
+QPushButton:focus {
+background: rgba(0, 0, 0, 0); 
+outline: none; /* 清聚焦虚线 */
+}</string>
+   </property>
+   <property name="text">
+    <string>一键搜索</string>
+   </property>
+   <property name="autoDefault">
+    <bool>false</bool>
+   </property>
+   <property name="default">
+    <bool>false</bool>
+   </property>
+   <property name="flat">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="Btn_search_4">
+   <property name="geometry">
+    <rect>
+     <x>420</x>
+     <y>56</y>
+     <width>240</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>18</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>IBeamCursor</cursorShape>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::ClickFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit{
+background-image: url(:/:/text2.png);
+border:none;
+color:white;
+placeholder-text-color:white;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+   <property name="dragEnabled">
+    <bool>true</bool>
+   </property>
+   <property name="readOnly">
+    <bool>false</bool>
+   </property>
+   <property name="placeholderText">
+    <string>目的地</string>
+   </property>
+   <property name="cursorMoveStyle">
+    <enum>Qt::CursorMoveStyle::LogicalMoveStyle</enum>
+   </property>
+   <property name="clearButtonEnabled">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QDateTimeEdit" name="Btn_search_3">
+   <property name="geometry">
+    <rect>
+     <x>420</x>
+     <y>10</y>
+     <width>240</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+     <horstretch>240</horstretch>
+     <verstretch>40</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>240</width>
+     <height>40</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>18</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QDateTimeEdit{
+background-color: transparent;
+background-image: url(:/:/text2.png);
+color: rgb(255, 255, 255);
+border:none;
+}
+QDateTimeEdit::up-button,QDateTimeEdit::down-button{
+background-color:transparent;
+border:none;
+width:0px;
+height:0px;
+}</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+   <property name="displayFormat">
+    <string>yyyy/MM/dd</string>
+   </property>
+  </widget>
+  <zorder>label</zorder>
+  <zorder>label_2</zorder>
+  <zorder>Btn_add</zorder>
+  <zorder>Btn_delete</zorder>
+  <zorder>Btn_delay</zorder>
+  <zorder>Btn_back</zorder>
+  <zorder>stackedWidget</zorder>
+  <zorder>Btn_add_2</zorder>
+  <zorder>Btn_delete_2</zorder>
+  <zorder>Btn_delay_2</zorder>
+  <zorder>Btn_search_1</zorder>
+  <zorder>Btn_search_2</zorder>
+  <zorder>Btn_search_5</zorder>
+  <zorder>Btn_search_4</zorder>
+  <zorder>Btn_search_3</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/:">
+        <file>staff.png</file>
+        <file>staff_blocked.png</file>
+        <file>staff_info.png</file>
+        <file>staff_modi.png</file>
+        <file>cover.png</file>
+        <file>text2.png</file>
+        <file>staff_info_2.png</file>
+    </qresource>
+</RCC>

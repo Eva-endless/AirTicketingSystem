@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>BackMusic.mp3</file>
+        <file>click.mp3</file>
+        <file>click.wav</file>
+    </qresource>
+</RCC>
